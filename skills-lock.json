@@ -1,0 +1,59 @@
+{
+  "skills": {
+    "motion": {
+      "computedHash": "3a6d5fb4a08f1bedb937151882e4818e551a20b49359092b7b370d2a0729147e",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-add-component": {
+      "computedHash": "0f692a8cc71fee94a705dc43f275a785921b31f84389c540e062815f24c9f2ce",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-animate": {
+      "computedHash": "ab8487d13d5e748a67a0345f496f7dd8add86cb5a785415e5617950c926b68a3",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-css-spring": {
+      "computedHash": "b8212155dca2ee82a34507c1332b681b49248082ed12604519431d54c8710bfe",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-docs": {
+      "computedHash": "a47ff204d010250319e90c2cb67ce2a2cace3cd1d49286b7befdefda91e4a613",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-modal": {
+      "computedHash": "459aa694c19f24d0db2c0aeebf60f3b0e758c19506d22080d9b4e010de7be75c",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-performance-audit": {
+      "computedHash": "a98cf465cead2b280af0d3ae98f1df8f00cc0dcd1d285fdd1dabf7e3abce17b9",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-transition-preview": {
+      "computedHash": "c8f48817b145d0c55d134364b19044d618e13b5c4fcc8286dde5ff861c11d369",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    },
+    "motion-upgrade": {
+      "computedHash": "fb95e946972a0a32f66a65fededeb34e60d13013fa84009119731c1e00c745e1",
+      "installMode": "copy",
+      "source": "./.agent/skills",
+      "sourceType": "local"
+    }
+  },
+  "version": 2
+}
