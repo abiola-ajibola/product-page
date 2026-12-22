@@ -1,0 +1,11 @@
+Model Information:
+* title:	Nissan Silvia S15 Custom
+* source:	https://sketchfab.com/3d-models/nissan-silvia-s15-custom-96beb139eafc4ff39954328fd996264c
+* author:	blakebella (https://sketchfab.com/blake2theback)
+
+Model License:
+* license type:	CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)
+* requirements:	Author must be credited. No commercial use. Modified versions can not be distributed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Nissan Silvia S15 Custom" (https://sketchfab.com/3d-models/nissan-silvia-s15-custom-96beb139eafc4ff39954328fd996264c) by blakebella (https://sketchfab.com/blake2theback) licensed under CC-BY-NC-ND-4.0 (http://creativecommons.org/licenses/by-nc-nd/4.0/)

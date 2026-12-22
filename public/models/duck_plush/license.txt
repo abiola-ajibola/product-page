@@ -1,0 +1,11 @@
+Model Information:
+* title:	Duck Plush
+* source:	https://sketchfab.com/3d-models/duck-plush-886b9a0dfbc34cf2bea40cfb724457a6
+* author:	SunnyBuns (https://sketchfab.com/SunnyBuns)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Duck Plush" (https://sketchfab.com/3d-models/duck-plush-886b9a0dfbc34cf2bea40cfb724457a6) by SunnyBuns (https://sketchfab.com/SunnyBuns) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
