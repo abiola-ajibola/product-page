@@ -1,3 +1,13 @@
-.paragraph {
-  color: var(--foreground);
+.page {
+  min-height: 100svh;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 72% 34%, color-mix(in srgb, var(--surface) 75%, transparent), transparent 24rem),
+    var(--background);
+}
+
+@media (max-width: 620px) {
+  .page {
+    overflow-y: auto;
+  }
 }

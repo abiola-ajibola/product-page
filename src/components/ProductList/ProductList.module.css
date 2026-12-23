@@ -1,0 +1,131 @@
+.collectionTitle {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 8px 20px 8px 0;
+  color: var(--text-secondary);
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.productList {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.productCard {
+  min-width: 220px;
+  height: 100%;
+  display: grid;
+  grid-template-rows: 1fr 56px;
+  overflow: hidden;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  color: inherit;
+  background: none;
+  font-family: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    border-color 220ms ease,
+    background 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.productCard:hover,
+.activeCard {
+  border-color: var(--border);
+  background: var(--surface);
+}
+
+.activeCard {
+  box-shadow: 0 12px 35px color-mix(in srgb, var(--foreground) 8%, transparent);
+  scale: 1.2;
+}
+
+.productCard:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: -2px;
+}
+
+.productImage {
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: var(--surface-muted);
+}
+
+.productImage img {
+  width: 76%;
+  height: 76%;
+  object-fit: cover;
+  aspect-ratio: 142.41/60.88;
+  border-radius: 2px;
+  filter: drop-shadow(
+    0 14px 10px color-mix(in srgb, var(--foreground) 10%, transparent)
+  );
+}
+
+.productMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.productMeta > span:first-child {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.productMeta strong {
+  overflow: hidden;
+  font: 600 11px var(--font-geist-sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.productMeta small {
+  color: var(--text-secondary);
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.cardPrice {
+  flex: none;
+  align-self: end;
+  padding-bottom: 3px;
+  font-size: 9px;
+}
+
+@media (max-width: 900px) {
+  .productCard {
+    flex: 1 0 170px;
+  }
+}
+
+@media (max-width: 620px) {
+  .productCard {
+    flex: 0 0 150px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .productCard,
+  .productImage {
+    transition: none;
+  }
+}
