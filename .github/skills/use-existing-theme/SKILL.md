@@ -35,7 +35,7 @@ Use this skill whenever adding or changing UI. Preserve the project's visual lan
    - Pass variants through props or class composition, not by duplicating the component.
    - Do not extract a wrapper or helper for a single use unless it improves a real semantic boundary or accessibility.
    - All new components should be in `src/components` directory
-   - Each component should be in the same folder as its css-modules file, all stylings for components should use css-modules where possible
+   - Each component should be grouped in the same directory as its css-modules file, all stylings for components should use css-modules where possible
 
 5. **Preserve responsive and theme behavior**
    - Match existing spacing, border, radius, shadow, and breakpoint patterns.
