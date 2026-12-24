@@ -31,6 +31,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ring {
-    animation-duration: 1800ms;
+    animation: none;
   }
 }

@@ -14,16 +14,18 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Sample Product",
+  title: "Orbit Product Bundle",
   description:
-    "Sample product page with 3D product preview, using Three.js and R3F",
+    "An interactive product showcase with 3D previews and a responsive component bundle",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <SiteHeader />
-      <body>{children}</body>
+      <body>
+        <SiteHeader />
+        {children}
+      </body>
     </html>
   );
 }

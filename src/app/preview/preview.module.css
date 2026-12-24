@@ -8,6 +8,8 @@
 
 @media (max-width: 620px) {
   .page {
+    min-height: calc(100svh - 64px);
+    overflow-x: hidden;
     overflow-y: auto;
   }
 }

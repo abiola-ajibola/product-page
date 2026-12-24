@@ -3,6 +3,7 @@
 import { Canvas, useFrame, useLoader } from "@react-three/fiber";
 import { OrbitControls, useProgress } from "@react-three/drei";
 import { Suspense, useMemo, useRef } from "react";
+import { useReducedMotion } from "motion/react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
@@ -49,9 +50,10 @@ function GltfModel({ url }: { url: string }) {
 
 function ProductModel({ product }: { product: Product }) {
   const group = useRef<THREE.Group>(null);
+  const reduceMotion = useReducedMotion();
 
   useFrame((state) => {
-    if (!group.current) return;
+    if (!group.current || reduceMotion) return;
     group.current.position.y = Math.sin(state.clock.elapsedTime * 0.8) * 0.06;
   });
 
@@ -66,6 +68,7 @@ function ProductModel({ product }: { product: Product }) {
 
 export function ProductViewer({ product }: { product: Product }) {
   const { active, progress } = useProgress();
+  const reduceMotion = useReducedMotion();
 
   return (
     <>
@@ -91,7 +94,7 @@ export function ProductViewer({ product }: { product: Product }) {
         <OrbitControls
           makeDefault
           enablePan={false}
-          enableDamping
+          enableDamping={!reduceMotion}
           dampingFactor={0.06}
           minDistance={3.5}
           maxDistance={8}
