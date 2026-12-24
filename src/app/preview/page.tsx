@@ -2,11 +2,10 @@
 
 import { useState } from "react";
 
-import { ProductHero } from "../components/ProductHero";
-import { ProductList } from "../components/ProductList";
-import { SiteHeader } from "../components/SiteHeader";
-import { products } from "../data/products";
-import styles from "./page.module.css";
+import { ProductHero } from "../../components/ProductHero";
+import { ProductList } from "../../components/ProductList";
+import { products } from "../../data/products";
+import styles from "./preview.module.css";
 
 export default function Home() {
   const [selectedId, setSelectedId] = useState(products[0].id);
@@ -14,7 +13,6 @@ export default function Home() {
 
   return (
     <main className={styles.page}>
-      <SiteHeader />
       <ProductHero product={selected} />
       <ProductList
         products={products}

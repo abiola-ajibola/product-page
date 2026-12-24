@@ -7,14 +7,6 @@ export function SiteHeader() {
         <span className={styles.brandMark} />
         <span>ORBIT</span>
       </button>
-      <nav className={styles.nav} aria-label="Primary navigation">
-        <button className={styles.navButton} type="button">Collection</button>
-        <button className={styles.navButton} type="button">Journal</button>
-      </nav>
-      <button className={styles.menuButton} type="button" aria-label="Open menu">
-        <span />
-        <span />
-      </button>
     </header>
   );
 }
