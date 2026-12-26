@@ -23,6 +23,26 @@ export type Product = {
 export const products: Product[] = [
   {
     id: 1,
+    name: "Micro Duck",
+    category: "Companion",
+    price: "$1,180",
+    color: "#b6c5bd",
+    accent: "#4e6258",
+    image: "/thumbnails/microduck.png",
+    model: "/models/microduck/scene.gltf",
+    cameraProps: { fov: 75, position: [30, 30, 30], up: [0, 10, 0] },
+    attribution: {
+      title: "Microduck",
+      sourceUrl:
+        "https://sketchfab.com/3d-models/microdino-custom-microduck-redesign-ebb921c68dce4d7ba8f98aef3d56eb13",
+      author: "william.rodrigo",
+      authorUrl: "https://sketchfab.com/william.rodrigo",
+      license: "CC-BY-4.0",
+      licenseUrl: "http://creativecommons.org/licenses/by/4.0/",
+    },
+  },
+  {
+    id: 2,
     name: "Night Runner",
     category: "Footwear",
     price: "$240",
@@ -36,26 +56,6 @@ export const products: Product[] = [
         "https://sketchfab.com/3d-models/black-sneakers-6cf710287b5340889834dab4b45d4860",
       author: "offlinebabe",
       authorUrl: "https://sketchfab.com/offlinebabe",
-      license: "CC-BY-4.0",
-      licenseUrl: "http://creativecommons.org/licenses/by/4.0/",
-    },
-  },
-  {
-    id: 2,
-    name: "Micro Duck",
-    category: "Companion",
-    price: "$1,180",
-    color: "#b6c5bd",
-    accent: "#4e6258",
-    image: "/thumbnails/microduck.png",
-    model: "/models/microduck/scene.gltf",
-    cameraProps: { fov: 10, position: [2, 2, 2], up: [0, 1, 0] },
-    attribution: {
-      title: "Microduck",
-      sourceUrl:
-        "https://sketchfab.com/3d-models/microdino-custom-microduck-redesign-ebb921c68dce4d7ba8f98aef3d56eb13",
-      author: "william.rodrigo",
-      authorUrl: "https://sketchfab.com/william.rodrigo",
       license: "CC-BY-4.0",
       licenseUrl: "http://creativecommons.org/licenses/by/4.0/",
     },

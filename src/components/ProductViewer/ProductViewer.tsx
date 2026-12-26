@@ -1,30 +1,24 @@
 "use client";
 
 import { Canvas, useFrame, useLoader } from "@react-three/fiber";
-import { OrbitControls, useProgress } from "@react-three/drei";
-import { Suspense, useMemo, useRef } from "react";
+import { OrbitControls, useAnimations, useProgress } from "@react-three/drei";
+import { Suspense, useEffect, useMemo, useRef } from "react";
 import { useReducedMotion } from "motion/react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
-
 import type { Product } from "../../data/products";
+
 import styles from "./ProductViewer.module.css";
 
-function scaleFactor(largestDimension: number) {
-  if (largestDimension < 0.5) return 10;
-  if (largestDimension > 1.2) return 2;
-  return 2.8;
-}
-
-function GltfModel({ url }: { url: string }) {
+function useGLTF(url: string) {
   const gltf = useLoader(GLTFLoader, url, (loader) => {
     const dracoLoader = new DRACOLoader();
     dracoLoader.setDecoderPath("https://www.gstatic.com/draco/v1/decoders/");
     loader.setDRACOLoader(dracoLoader);
   });
-  const prepared = useMemo(() => {
-    const scene = gltf.scene.clone(true);
+  return useMemo(() => {
+    const scene = gltf.scene;
     scene.traverse((child) => {
       if (child instanceof THREE.Mesh) {
         child.castShadow = true;
@@ -32,20 +26,29 @@ function GltfModel({ url }: { url: string }) {
       }
     });
 
+    scene.updateMatrixWorld(true);
     const box = new THREE.Box3().setFromObject(scene);
     const size = box.getSize(new THREE.Vector3());
     const center = box.getCenter(new THREE.Vector3());
     scene.position.sub(center);
 
     const largestDimension = Math.max(size.x, size.y, size.z);
-    const scale =
-      largestDimension > 0
-        ? scaleFactor(largestDimension) / largestDimension
-        : 1;
-    return { scene, scale };
+    const scale = largestDimension > 0 ? 2.8 / largestDimension : 1;
+    return { scene, scale, model: gltf };
   }, [gltf]);
+}
 
-  return <primitive object={prepared.scene} scale={prepared.scale} />;
+function GLTFModel({ url }: { url: string }) {
+  const { model, scale, scene } = useGLTF(url);
+  const { actions, clips } = useAnimations(model.animations, scene);
+
+  useEffect(() => {
+    if (clips.length === 0) return;
+    const action = actions[clips[0]?.name];
+    if (action) action?.reset().play();
+  }, [actions, clips]);
+
+  return <primitive object={scene} scale={scale} />;
 }
 
 function ProductModel({ product }: { product: Product }) {
@@ -60,7 +63,7 @@ function ProductModel({ product }: { product: Product }) {
   return (
     <group ref={group}>
       <Suspense fallback={null}>
-        <GltfModel url={product.model} />
+        <GLTFModel url={product.model} />
       </Suspense>
     </group>
   );
