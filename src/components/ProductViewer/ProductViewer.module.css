@@ -29,6 +29,42 @@
   }
 }
 
+.animationButton {
+  position: absolute;
+  z-index: 4;
+  right: 16px;
+  bottom: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-primary);
+  background: var(--surface);
+  box-shadow: 0 8px 24px color-mix(in srgb, var(--foreground) 10%, transparent);
+  font-family: var(--font-geist-mono);
+  font-size: 11px;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.animationButton:hover {
+  background: var(--surface-muted);
+}
+
+.animationButton:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.animationButton span {
+  width: 12px;
+  font-size: 10px;
+  text-align: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ring {
     animation: none;
