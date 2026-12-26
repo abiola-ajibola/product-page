@@ -7,28 +7,14 @@ import { motion, useReducedMotion } from "motion/react";
 import { products } from "@/data/products";
 import styles from "./page.module.css";
 
-const components = [
-  {
-    number: "01",
-    name: "SiteHeader",
-    detail: "The shared brand frame and route utility.",
-  },
-  {
-    number: "02",
-    name: "ProductHero",
-    detail: "Responsive product story, details, and 3D stage.",
-  },
-  {
-    number: "03",
-    name: "ProductViewer",
-    detail: "Interactive R3F canvas with orbit controls.",
-  },
-  {
-    number: "04",
-    name: "ProductList",
-    detail: "A touch-friendly collection selector.",
-  },
-];
+const modelSummaries: Record<number, string> = {
+  1: "A stylized animated companion with a playful, compact silhouette.",
+  2: "A dark sneaker study focused on layered materials and everyday form.",
+  3: "A customized Silvia S15 with tuned proportions and automotive detail.",
+  5: "A soft collectible interpreted through rounded, tactile geometry.",
+  6: "A practical safety object with a clean, industrial construction.",
+  7: "Khronos' classic reference duck, rendered as an interactive 3D sample.",
+};
 
 export default function Home() {
   const reduceMotion = useReducedMotion();
@@ -148,10 +134,10 @@ export default function Home() {
                 }
           }
         >
-          {components.map((component) => (
+          {products.map((product) => (
             <motion.article
               className={styles.componentCard}
-              key={component.name}
+              key={product.id}
               variants={
                 reduceMotion
                   ? undefined
@@ -162,9 +148,8 @@ export default function Home() {
               }
               transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             >
-              <span className={styles.componentNumber}>{component.number}</span>
-              <h3>{component.name}</h3>
-              <p>{component.detail}</p>
+              <h3>{product.name}</h3>
+              <p>{modelSummaries[product.id]}</p>
             </motion.article>
           ))}
         </motion.div>
