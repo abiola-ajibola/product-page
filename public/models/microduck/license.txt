@@ -1,7 +1,7 @@
 Model Information:
 * title:	Microduck
 * source:	https://sketchfab.com/3d-models/microduck-1579de821da94e1e819619869cb0093c
-* author:	silva.williamsrodrigo (https://sketchfab.com/silva.williamsrodrigo)
+* author:	silva.williamsrodrigo (https://sketchfab.com/william.rodrigo)
 
 Model License:
 * license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

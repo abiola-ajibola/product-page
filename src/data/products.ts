@@ -47,9 +47,10 @@ export const products: Product[] = [
     model: "/models/microduck/scene.gltf",
     attribution: {
       title: "Microduck",
-      sourceUrl: "https://sketchfab.com/3d-models/microduck-1579de821da94e1e819619869cb0093c",
-      author: "silva.williamsrodrigo",
-      authorUrl: "https://sketchfab.com/silva.williamsrodrigo",
+      sourceUrl:
+        "https://sketchfab.com/3d-models/microdino-custom-microduck-redesign-ebb921c68dce4d7ba8f98aef3d56eb13",
+      author: "william.rodrigo",
+      authorUrl: "https://sketchfab.com/william.rodrigo",
       license: "CC-BY-4.0",
       licenseUrl: "http://creativecommons.org/licenses/by/4.0/",
     },
