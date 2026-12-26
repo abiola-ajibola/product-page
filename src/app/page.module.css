@@ -295,7 +295,7 @@
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
-    grid-template-columns: 42% 58%;
+    grid-template-columns: 1fr;
     padding-top: 36px;
     padding-bottom: 36px;
   }
@@ -305,16 +305,17 @@
   }
 
   .lede {
-    max-width: 360px;
+    max-width: 520px;
   }
 
   .stats {
-    max-width: 360px;
+    max-width: 440px;
   }
 
   .productStage {
-    height: 480px;
-    min-height: 480px;
+    height: min(56svh, 540px);
+    min-height: 420px;
+    margin: 36px 0 0;
   }
 
   .componentCard {
@@ -347,16 +348,17 @@
   }
 
   .hero h1 {
-    max-width: 340px;
-    font-size: clamp(46px, 16vw, 58px);
+    max-width: 100%;
+    font-size: clamp(42px, 15vw, 58px);
   }
 
   .lede {
-    max-width: 340px;
+    max-width: 100%;
     margin-top: 20px;
   }
 
   .actions {
+    flex-wrap: wrap;
     gap: 16px;
     margin-top: 24px;
   }
@@ -374,13 +376,23 @@
     margin-top: 26px;
   }
 
+  .stats div {
+    padding-right: 8px;
+  }
+
+  .stats div + div {
+    padding-left: 8px;
+  }
+
   .stats dd {
     font-size: 10px;
+    overflow-wrap: anywhere;
   }
 
   .productStage {
-    height: 360px;
-    min-height: 360px;
+    width: 100%;
+    height: clamp(320px, 100vw, 380px);
+    min-height: 0;
     margin: 28px 0 0;
   }
 
@@ -435,7 +447,7 @@
 
   .componentCard {
     min-height: 150px;
-    flex-basis: 100%;
+    flex: 1 1 100%;
   }
 
   .bundleStrip {
@@ -454,12 +466,16 @@
   }
 
   .hero h1 {
-    font-size: 44px;
+    font-size: clamp(40px, 13vw, 46px);
   }
 
   .actions {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .primaryAction {
+    width: 100%;
   }
 
   .secondaryAction {
@@ -471,8 +487,7 @@
   }
 
   .productStage {
-    height: 330px;
-    min-height: 330px;
+    height: 300px;
   }
 
   .componentSection {

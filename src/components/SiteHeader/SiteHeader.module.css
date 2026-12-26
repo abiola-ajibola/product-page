@@ -91,7 +91,7 @@
 
 @media (max-width: 900px) {
   .header {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 
   .nav {
@@ -102,5 +102,16 @@
 @media (max-width: 620px) {
   .header {
     height: 64px;
+    padding-inline: 20px;
+  }
+
+  .brand {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .header {
+    padding-inline: 16px;
   }
 }

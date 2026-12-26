@@ -122,33 +122,71 @@
 
 @media (max-width: 620px) {
   .hero {
-    height: 510px;
-    min-height: 510px;
-    grid-template-columns: 1fr;
-    padding: 0 20px;
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 20px 20px;
   }
 
   .details {
-    align-self: start;
-    padding-top: 34px;
+    width: 100%;
+    max-width: none;
+    align-self: stretch;
+    padding: 34px 0 0;
   }
 
   .details h1 {
-    max-width: 280px;
-    font-size: 48px;
+    max-width: 100%;
+    font-size: clamp(44px, 14vw, 58px);
+    letter-spacing: -0.055em;
   }
 
   .description {
-    max-width: 290px;
+    max-width: 420px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+  }
+
+  .attribution {
+    max-width: 100%;
   }
 
   .viewer {
-    height: 330px;
-    min-height: 330px;
-    inset: 180px -55px 0 20%;
+    width: calc(100% + 40px);
+    height: clamp(320px, 95vw, 430px);
+    min-height: 0;
+    position: relative;
+    inset: auto;
+    margin: 8px -20px 0;
   }
 
   .index {
     right: 20px;
+    bottom: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero {
+    padding-inline: 16px;
+  }
+
+  .details h1 {
+    font-size: 42px;
+  }
+
+  .viewer {
+    width: calc(100% + 32px);
+    height: 300px;
+    margin-inline: -16px;
+  }
+
+  .shopButton {
+    min-width: 0;
+    flex: 1 1 150px;
   }
 }

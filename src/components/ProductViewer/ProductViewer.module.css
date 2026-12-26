@@ -65,6 +65,15 @@
   text-align: center;
 }
 
+@media (max-width: 620px) {
+  .animationButton {
+    right: 12px;
+    bottom: 12px;
+    min-height: 44px;
+    max-width: calc(100% - 24px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .ring {
     animation: none;
