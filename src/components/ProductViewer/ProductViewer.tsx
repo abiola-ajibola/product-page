@@ -7,6 +7,7 @@ import { useReducedMotion } from "motion/react";
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { DRACOLoader } from "three/examples/jsm/loaders/DRACOLoader.js";
+import { clone as cloneSkinned } from "three/examples/jsm/utils/SkeletonUtils.js";
 import type { Product } from "../../data/products";
 
 import styles from "./ProductViewer.module.css";
@@ -18,7 +19,7 @@ function useGLTF(url: string) {
     loader.setDRACOLoader(dracoLoader);
   });
   return useMemo(() => {
-    const scene = gltf.scene;
+    const scene = cloneSkinned(gltf.scene);
     scene.traverse((child) => {
       if (child instanceof THREE.Mesh) {
         child.castShadow = true;
