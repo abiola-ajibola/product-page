@@ -80,7 +80,11 @@ export function ProductViewer({ product }: { product: Product }) {
       )}
       <Canvas
         shadows
-        camera={{ position: [0, 0.25, 5.2], fov: 38 }}
+        camera={
+          product.cameraProps
+            ? product.cameraProps
+            : { position: [5, 0.25, 5.2], fov: 38 }
+        }
         gl={{ antialias: true, alpha: true }}
       >
         <ambientLight intensity={1.8} />
